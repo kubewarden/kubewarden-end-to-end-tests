@@ -30,7 +30,7 @@ var _ = Describe("E2E - Build the airgap upgrade archive", Label("prepare-upgrad
 	It("Execute the script to build the archive", func() {
 
 		// Could be useful for manual debugging!
-		GinkgoWriter.Printf("Executed command: %s %s %s\n", airgapUpgradeScript, "build")
+		GinkgoWriter.Printf("Executed command: %s %s\n", airgapUpgradeScript, "build")
 		out, err := exec.Command(airgapUpgradeScript, "build").CombinedOutput()
 		Expect(err).To(Not(HaveOccurred()), string(out))
 	})
